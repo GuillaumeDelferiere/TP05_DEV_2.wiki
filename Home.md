@@ -1,15 +1,15 @@
 # Diagramme UML
 ## Diagramme UML Animaux
 
-<img width="471" alt="énoncé1" src="https://github.com/user-attachments/assets/f876ef0b-f668-4503-937c-1639b6af1841" />
+<img width="431" alt="énoncé animaux" src="https://github.com/user-attachments/assets/697824d8-e92f-470b-a066-58853429758b" />
 
 ## Diagramme UML Classe
 
-<img width="591" alt="énoncé classe" src="https://github.com/user-attachments/assets/4fad7586-6182-4e2d-b110-0c30ee889d83" />
+<img width="568" alt="énoncé classe" src="https://github.com/user-attachments/assets/8049bd30-df16-40a6-b985-ae4982fb7ab8" />
 
 ## Diagramme UML Email
 
-<img width="497" alt="énoncé mail" src="https://github.com/user-attachments/assets/03116284-ba84-4242-a554-f3eb6fb4910b" />
+<img width="494" alt="énoncé mail" src="https://github.com/user-attachments/assets/2ed3181e-75bc-4b8b-ba73-92b84aedff70" />
 
 # Vidéo Explicative
 ## Vidéo explicative concernant le diagramme UML Animaux et l'implémentation python 
