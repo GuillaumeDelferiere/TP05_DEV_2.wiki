@@ -1,7 +1,8 @@
 # Diagramme UML
 ## Diagramme UML Animaux
 
-<img width="431" alt="énoncé animaux" src="https://github.com/user-attachments/assets/697824d8-e92f-470b-a066-58853429758b" />
+<img width="444" alt="Capture d’écran 2025-01-03 à 10 08 46" src="https://github.com/user-attachments/assets/1458a56f-db07-435b-b6ee-b0f64e8b8c15" />
+
 
 ## Diagramme UML Classe
 
