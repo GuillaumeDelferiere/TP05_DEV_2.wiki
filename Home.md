@@ -1,12 +1,14 @@
 # Diagramme UML
 ## Diagramme UML Animaux
 
-<img width="454" alt="Capture d’écran 2025-01-03 à 10 10 45" src="https://github.com/user-attachments/assets/0bdd259f-b5d5-43a8-b620-bb90c8210cf1" />
+<img width="695" alt="Capture d’écran 2025-01-10 à 16 32 58" src="https://github.com/user-attachments/assets/019739d2-934f-435a-b32c-b06a8b44264f" />
+
 
 
 ## Diagramme UML Classe
 
-<img width="568" alt="énoncé classe" src="https://github.com/user-attachments/assets/8049bd30-df16-40a6-b985-ae4982fb7ab8" />
+<img width="530" alt="Capture d’écran 2025-01-10 à 16 33 34" src="https://github.com/user-attachments/assets/ccabde5c-3e79-408c-af0c-4431ed6be74e" />
+
 
 ## Diagramme UML Email
 
